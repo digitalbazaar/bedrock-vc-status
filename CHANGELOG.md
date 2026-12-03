@@ -1,5 +1,10 @@
 # bedrock-vc-status ChangeLog
 
+## 2.4.0 - 2026-12-dd
+
+### Changed
+- Use `@bedrock/service-core@12`.
+
 ## 2.3.0 - 2025-11-20
 
 ### Added
